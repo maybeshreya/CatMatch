@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Saturated Neo-Brutalist Colors */
+  --color-neo-pink: #ec4899;
+  --color-neo-orange: #f97316;
+  --color-neo-yellow: #eab308;
+  --color-neo-green: #22c55e;
+  --color-neo-blue: #3b82f6;
+  --color-neo-dark: #0f0f10;
+  --color-neo-cream: #fafaf9; /* Stone 50 */
+  --color-neo-gray: #e7e5e4; /* Stone 200 */
+}
+
+/* Custom Base Styles */
+@layer base {
+  body {
+    background-color: var(--color-neo-cream);
+    color: var(--color-neo-dark);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Neo-Brutalist Utilities */
+@layer utilities {
+  .neo-border {
+    border: 3px solid var(--color-neo-dark);
+  }
+  .neo-border-sm {
+    border: 2px solid var(--color-neo-dark);
+  }
+  .neo-border-lg {
+    border: 4px solid var(--color-neo-dark);
+  }
+  
+  .neo-shadow {
+    box-shadow: 4px 4px 0px 0px rgba(15, 15, 16, 1);
+  }
+  .neo-shadow-lg {
+    box-shadow: 8px 8px 0px 0px rgba(15, 15, 16, 1);
+  }
+  .neo-shadow-sm {
+    box-shadow: 2px 2px 0px 0px rgba(15, 15, 16, 1);
+  }
+  
+  /* Hover effects for buttons */
+  .neo-btn-hover {
+    transition: all 0.1s ease-in-out;
+  }
+  .neo-btn-hover:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px rgba(15, 15, 16, 1);
+  }
+  .neo-btn-hover:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px 0px rgba(15, 15, 16, 1);
+  }
+}
+
+/* Custom scrollbar matching neo-brutalist theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-neo-cream);
+  border-left: 3px solid var(--color-neo-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-neo-dark);
+  border: 2px solid var(--color-neo-cream);
+}
